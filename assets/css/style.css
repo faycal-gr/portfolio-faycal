@@ -1,0 +1,753 @@
+/* =========================
+   FONTS
+========================= */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+}
+
+html {
+  font-size: 62.5%;
+
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* selection */
+*::selection {
+  background: #22c55e;
+  color: #fff;
+}
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #16a34a;
+}
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 10%;
+  background: #ffffff;
+  z-index: 1000;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* logo */
+header .logo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #14532d;
+}
+
+/* nav links */
+header nav {
+  display: flex;
+  gap: 30px;
+}
+
+header nav a {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  position: relative;
+  transition: .1s;
+}
+
+header nav a:hover {
+  color: #16a34a;
+}
+
+/* underline hover */
+header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #22c55e;
+  transition: .1s;
+}
+
+header nav a:hover::after {
+  width: 100%;
+}
+
+/* mobile menu icon */
+#menu {
+  font-size: 2.6rem;
+  cursor: pointer;
+  display: none;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section {
+  min-height: 100vh;
+  padding: 100px 10% 60px;
+}
+
+/* =========================
+   HERO — GARDENER STYLE
+========================= */
+.home {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+  background: linear-gradient(135deg, #0f1f14, #1f3a2a);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* particles */
+#particles-js {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* content */
+.home .content {
+  flex: 1 1 45rem;
+  z-index: 1;
+}
+
+.home .content h2 {
+  font-size: 4.6rem;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.home .content h2 span {
+  color: #4ade80;
+}
+
+.home .content p {
+  font-size: 2rem;
+  margin: 1.5rem 0;
+  color: #e5e7eb;
+}
+
+.home .content p span {
+  color: #22c55e;
+  font-weight: 700;
+}
+
+/* button */
+.home .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 1.4rem 2.8rem;
+  border-radius: 50px;
+
+  background: #22c55e;
+  color: #052e16;
+  font-size: 1.5rem;
+  font-weight: 700;
+
+  box-shadow: 0 12px 28px rgba(34,197,94,0.35);
+  transition: .3s;
+}
+
+.home .btn:hover {
+  background: #15803d;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* image */
+.home .image {
+  flex: 1 1 40rem;
+  text-align: center;
+  z-index: 1;
+}
+
+.home .image img {
+  width: 340px;
+  max-width: 90%;
+  border-radius: 20px;
+  border: 4px solid #22c55e;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  transition: .35s;
+}
+
+.home .image img:hover {
+  transform: scale(1.05);
+}
+
+/* socials */
+.socials {
+  margin-top: 25px;
+}
+
+.social-icons {
+  list-style: none;
+}
+
+.social-icons li {
+  display: inline-block;
+  margin: 0 6px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+
+  background: #111;
+  color: #22c55e;
+  border: 1px solid #22c55e;
+
+  font-size: 1.7rem;
+  transition: .3s;
+}
+
+.social-icons a:hover {
+  background: #22c55e;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+
+  header {
+    padding: 0 6%;
+  }
+
+  section {
+    padding: 110px 6% 60px;
+  }
+
+  .home {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .home .content h2 {
+    font-size: 3.4rem;
+  }
+
+  .home .content p {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 600px) {
+
+  #menu {
+    display: block;
+  }
+
+  header nav {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    width: 70%;
+    height: 100%;
+    background: #052e16;
+    flex-direction: column;
+    padding: 30px;
+    transition: .3s;
+  }
+
+  header nav.active {
+    right: 0;
+  }
+
+  header nav a {
+    color: #fff;
+    font-size: 1.8rem;
+  }
+
+  .home .content h2 {
+    font-size: 2.7rem;
+  }
+
+  .home .btn {
+    font-size: 1.3rem;
+  }
+}
+/* =========================
+   ABOUT SECTION — GARDENER THEME
+   Colors: Green / White / Black
+========================= */
+
+.section.light {
+  background: #ffffff;
+  padding: 90px 8%;
+  text-align: center;
+}
+
+/* عنوان القسم */
+.section.light h2 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* خط أخضر تحت العنوان */
+.section.light h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #2e7d32;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+/* الفقرات */
+.section.light p {
+  max-width: 850px;
+  margin: 18px auto;
+  font-size: 1.8rem;
+  line-height: 1.8;
+  color: #333;
+  background: #f7faf7;
+  padding: 20px 26px;
+  border-radius: 12px;
+
+  /* تأثير كرت */
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+
+  /* حد جانبي أخضر */
+  border-left: 6px solid #2e7d32;
+
+  transition: 0.3s;
+}
+
+/* hover */
+.section.light p:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(0,0,0,0.10);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* تابلت */
+@media (max-width: 900px) {
+  .section.light {
+    padding: 70px 6%;
+  }
+
+  .section.light h2 {
+    font-size: 2.6rem;
+  }
+
+  .section.light p {
+    font-size: 1.6rem;
+  }
+}
+
+/* موبايل */
+@media (max-width: 480px) {
+  .section.light {
+    padding: 60px 5%;
+  }
+
+  .section.light h2 {
+    font-size: 2.2rem;
+  }
+
+  .section.light p {
+    font-size: 1.5rem;
+    padding: 16px 18px;
+  }
+}
+/* =========================
+   EXPERIENCE SECTION — GARDENER STYLE
+========================= */
+
+#experience.section {
+  background: #f4f8f4;
+  padding: 90px 8%;
+}
+
+/* عنوان القسم */
+#experience h2 {
+  text-align: center;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+#experience h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #2e7d32;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+/* شبكة البلوكات */
+#experience {
+  display: block;
+}
+
+#experience .block {
+  background: #ffffff;
+  max-width: 950px;
+  margin: 22px auto;
+  padding: 28px 32px;
+  border-radius: 14px;
+
+  /* كرت */
+  box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+
+  /* خط أخضر جانبي */
+  border-left: 6px solid #2e7d32;
+
+  transition: 0.3s;
+}
+
+/* hover */
+#experience .block:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* عنوان الخبرة */
+#experience .block h3 {
+  font-size: 2rem;
+  color: #145a1f;
+  margin-bottom: 6px;
+}
+
+/* التاريخ / المكان */
+#experience .block span {
+  display: inline-block;
+  font-size: 1.4rem;
+  color: #666;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+/* اللائحة */
+#experience .block ul {
+  padding-left: 18px;
+}
+
+#experience .block ul li {
+  font-size: 1.6rem;
+  color: #333;
+  margin: 8px 0;
+  line-height: 1.6;
+  position: relative;
+}
+
+/* نقطة خضراء بدل bullet */
+#experience .block ul li::marker {
+  color: #2e7d32;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  #experience.section {
+    padding: 70px 6%;
+  }
+
+  #experience h2 {
+    font-size: 2.6rem;
+  }
+
+  #experience .block {
+    padding: 22px;
+  }
+
+  #experience .block h3 {
+    font-size: 1.8rem;
+  }
+
+  #experience .block ul li {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+
+  #experience.section {
+    padding: 60px 5%;
+  }
+
+  #experience h2 {
+    font-size: 2.2rem;
+  }
+
+  #experience .block {
+    padding: 18px;
+  }
+
+}
+/* =========================
+   SECTIONS BASE STYLE
+========================= */
+
+.section {
+  padding: 90px 8%;
+  background: #ffffff;
+}
+
+.section.light {
+  background: #f3f7f3;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #2e7d32;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+.section p {
+  max-width: 900px;
+  margin: 12px auto;
+  font-size: 1.7rem;
+  color: #333;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.section p strong {
+  color: #1b5e20;
+}
+
+/* =========================
+   SKILLS TAGS
+========================= */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.skills span {
+  background: #2e7d32;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(46,125,50,0.25);
+  transition: 0.25s;
+}
+
+.skills span:hover {
+  background: #1b5e20;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.35s;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+}
+
+/* =========================
+   PERSONAL STORY
+========================= */
+
+.section:not(.light) {
+  background: #ffffff;
+}
+
+.section:not(.light) p {
+  max-width: 850px;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  font-size: 1.6rem;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  font-family: "Poppins", sans-serif;
+  transition: 0.25s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #2e7d32;
+  box-shadow: 0 0 0 3px rgba(46,125,50,0.15);
+}
+
+.contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  border-radius: 50px;
+  background: #2e7d32;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 8px 22px rgba(46,125,50,0.35);
+}
+
+.contact-form button:hover {
+  background: #1b5e20;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #0f1a12;
+  color: #e8f5e9;
+  text-align: center;
+  padding: 28px 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .section {
+    padding: 70px 6%;
+  }
+
+  .section h2 {
+    font-size: 2.4rem;
+  }
+
+  .section p {
+    font-size: 1.5rem;
+  }
+
+  .gallery img {
+    height: 200px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .section {
+    padding: 60px 5%;
+  }
+
+  .skills span {
+    font-size: 1.3rem;
+    padding: 8px 14px;
+  }
+
+}
+
